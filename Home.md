@@ -5,8 +5,8 @@ package org.example;
 
 import net.ritasister.wgrp.api.WorldGuardRegionProtect;
 import net.ritasister.wgrp.api.WorldGuardRegionProtectProvider;
+import net.ritasister.wgrp.api.manager.regions.RegionAdapterManager;
 import net.ritasister.wgrp.api.messaging.MessagingService;
-import net.ritasister.wgrp.api.regions.RegionAdapter;
 import org.bukkit.Location;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -29,7 +29,7 @@ public class FantasticClass implements Listener {
         Location location = event.getTo();
         String exampleCmd = "/test";
 
-        RegionAdapter regionAdapter = api.getRegionAdapter();
+        RegionAdapterManager regionAdapter = api.getRegionAdapter();
         MessagingService messagingService = api.getMessagingService();
 
         if(regionAdapter.checkStandingRegion(location)) {

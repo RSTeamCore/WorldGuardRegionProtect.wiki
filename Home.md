@@ -38,8 +38,8 @@ public class FantasticClass implements Listener {
         }
 
         /*
-        Or do just cancel join into the region.
-        */
+         * Or do just cancel join into the region.
+         */
         if(regionAdapter.checkStandingRegion(location)) {
             event.setCancelled(true);
         }

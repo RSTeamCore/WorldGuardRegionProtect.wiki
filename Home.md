@@ -6,6 +6,7 @@ When the plugin is enabled, an instance of LuckPerms will be provided in the Buk
 RegisteredServiceProvider<WorldGuardRegionProtect> provider = Bukkit.getServicesManager().getRegistration(WorldGuardRegionProtect.class);
 if (provider != null) {
     WorldGuardRegionProtect api = provider.getProvider();
+}
 ```
 
 or get instance api from plugin provider:

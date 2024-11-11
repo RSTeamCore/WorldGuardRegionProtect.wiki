@@ -14,4 +14,4 @@ or get instance api from plugin provider:
 WorldGuardRegionProtect provider = WorldGuardRegionProtectProvider.get();
 ```
 
-examples use api of [WorldGuardRegionProtect you can seen here](https://github.com/[RSTeamCore/WGRPAddonExample](https://github.com/RSTeamCore/WGRPAddonExample)).
+examples use api of [WorldGuardRegionProtect you can seen here](https://github.com/[RSTeamCore/WGRPAddonExample](https://github.com/RSTeamCore/WGRPAddonExample).
